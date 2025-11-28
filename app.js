@@ -11,7 +11,7 @@ function seletorHTML(tag, texto) {
 
 function msgInicial() {
     seletorHTML ('h1', 'Jojo Secreto');
-    seletorHTML ('p', `Escolha um numero entre 1 e ${numeroLimite}}`);
+    seletorHTML ('p', `Escolha um numero entre 1 e ${numeroLimite}`);
 }
 
 msgInicial();
